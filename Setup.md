@@ -1,5 +1,3 @@
-## Setup
-
 Copy `peteshow.min.js` and `peteshow.css` and add them to your app.
 
 > **BE CAREFUL:** You don't want to load these files on a
