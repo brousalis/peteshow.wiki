@@ -1,4 +1,4 @@
-If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins/), you can manually initialize Peteshow:
+If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins/), you can manually initialize Peteshow using the javascript console or manually.
 
 `Peteshow.init()` will add the Peteshow menu to your body.
 
@@ -6,7 +6,7 @@ If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wik
 
 #### Keybindings
 
-You can use the backtick ``` ` ``` to toggle the Peteshow menu.
+Pressing backtick ``` ` ``` will toggle the Peteshow menu.
 
 Once the Peteshow menu is opened, the following keybindings are available:
 
