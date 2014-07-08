@@ -1,20 +1,5 @@
 #### Usage
 
-In order to use the helper, you must first add to your
-`config/environments/development|test|staging.rb`:
-
-```ruby
-config.peteshow.enabled = true
-config.assets.precompile += %w( peteshow.js peteshow.css )
-```
-
-Peteshow is disabled by default (just incase...), so you have to
-manually enable it using the `config.peteshow.enabled` flag. With Rails
-4.1 changes to sprockets, we must also add the files to the asset
-pipeline.
-
-Then you can use the helper in your application:
-
 ```ruby
 peteshow_include_tag if defined? peteshow_include_tag
 ```
