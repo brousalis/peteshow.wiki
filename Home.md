@@ -3,6 +3,7 @@
 - [Usage](https://github.com/brousalis/peteshow/wiki/Usage)
 - [Custom plugins](https://github.com/brousalis/peteshow/wiki/Custom-plugins)
 - [Customization](https://github.com/brousalis/peteshow/wiki/Customization)
+- [Plugin example](https://github.com/brousalis/peteshow/wiki/Plugin-example)
 - [Change log](https://github.com/brousalis/peteshow/wiki/Change-log)
 
 Also specific pages for frameworks:
