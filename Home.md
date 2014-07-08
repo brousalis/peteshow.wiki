@@ -1,12 +1,3 @@
-# Peteshow
-
-Peteshow is a javascript plugin for filling out forms with fake data for testing purposes. You can configure the functionality by creating a custom plugin.
-
-![Imgur](http://i.imgur.com/E4OLrIx.png)
-
-![Imgur](http://i.imgur.com/JcT5eMS.png)
-
-
 ## Getting Started
 See the [Wiki on GitHub](https://github.com/brousalis/peteshow/wiki) for documentation.
 
