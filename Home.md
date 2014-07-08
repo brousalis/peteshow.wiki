@@ -6,7 +6,7 @@
 - [Change log](https://github.com/brousalis/peteshow/wiki/Change-log)
 
 Also specific pages for frameworks:
-- [Ruby on Rails](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails-gem)
+- [Ruby on Rails](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails)
 
 ### Further notes
 [![enova](https://www.enova.com/wp-content/uploads/2014/01/Enova-logo.jpg)](http://www.enova.com)
