@@ -4,8 +4,8 @@ In order to use the helper, you must first add to your
 `config/environments/development|test|staging.rb`:
 
 ```ruby
-  config.peteshow.enabled = true
-  config.assets.precompile += %w( peteshow.js peteshow.css )
+config.peteshow.enabled = true
+config.assets.precompile += %w( peteshow.js peteshow.css )
 ```
 
 Peteshow is disabled by default (just incase...), so you have to
