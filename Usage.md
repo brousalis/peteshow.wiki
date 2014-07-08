@@ -11,8 +11,8 @@ You can use the backtick ``` ` ``` to toggle the Peteshow menu.
 Once the Peteshow menu is opened, the following keybindings are available:
 
 <table>
-  <tr><td>F</td><td>Fills out forms</td></tr>
-  <tr><td>Q</td><td>Fills out forms then submits</td></tr>
-  <tr><td>H</td><td>Hides the Peteshow menu (refresh to bring it back)</td></tr>
-  <tr><td>R</td><td>Clears the stored fields</td></tr>
+  <tr><td>f</td><td>Fills out forms</td></tr>
+  <tr><td>q</td><td>Fills out forms then submits</td></tr>
+  <tr><td>h</td><td>Hides the Peteshow menu (refresh to bring it back)</td></tr>
+  <tr><td>r</td><td>Clears the stored fields</td></tr>
 </table>
