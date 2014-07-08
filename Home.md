@@ -2,19 +2,7 @@
 
 Peteshow is a javascript plugin for filling out forms with fake data for testing purposes. You can configure the functionality by creating a custom plugin.
 
-## Setup
 
-Copy `peteshow.min.js` and `peteshow.css` and add them to your app.
-
-**BE CAREFUL:** You don't want to load these files on a
-production environment. If you are using Rails, you can use the
-`peteshow` gem to help.
-
-The Peteshow menu will appear on the upper-left of the browser page. You can also hit the '`' key to toggle the Peteshow menu.
-
-![Imgur](http://i.imgur.com/E4OLrIx.png)
-
-![Imgur](http://i.imgur.com/G95rfW9.png)
 
 ### Ruby on Rails
 
