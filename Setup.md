@@ -32,7 +32,7 @@ You can then utilize the `peteshow_include_tag` helper and
 
 #### Initializing
 
-In order to use the helper, you must first add to your `config/environments/development|test|staging.rb`
+In order to use the helper, you must add to your `config/environments/development|test|staging.rb`
 
 ```ruby
 config.peteshow.enabled = true
