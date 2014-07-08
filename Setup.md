@@ -2,12 +2,27 @@
 
 Copy `peteshow.min.js` and `peteshow.css` and add them to your app.
 
-**BE CAREFUL:** You don't want to load these files on a
-production environment. If you are using Rails, you can use the
-`peteshow` gem to help.
+> **BE CAREFUL:** You don't want to load these files on a
+> production environment. If you are using Rails, you can use the
+> `peteshow` gem to help. [Read more](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails) about the gem.
 
-The Peteshow menu will appear on the upper-left of the browser page. You can also hit the '`' key to toggle the Peteshow menu.
+### Ruby on Rails
 
-![Imgur](http://i.imgur.com/E4OLrIx.png)
+#### Installation
 
-![Imgur](http://i.imgur.com/G95rfW9.png)
+Add to your `Gemfile`:
+
+```ruby
+gem 'peteshow'
+```
+
+If you do not want the gem to load in production:
+
+```ruby
+group :development, :test, :staging do
+  gem 'peteshow'
+end
+```
+
+You can then utilize the `peteshow_include_tag` helper and
+`config.peteshow.enabled` flag. [Read more](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails) about how they work.
