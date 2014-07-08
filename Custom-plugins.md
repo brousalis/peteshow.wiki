@@ -40,3 +40,5 @@ options = {
   form        : '#login, .new_customer, .test_form'
 }
 ```
+
+[Read more](https://github.com/brousalis/peteshow/wiki/Custom-plugins/) about how to customize the functionality of Peteshow using the options hash.
