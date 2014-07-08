@@ -1,3 +1,4 @@
+- [Home](https://github.com/brousalis/peteshow/wiki/Home)
 - [Setup](https://github.com/brousalis/peteshow/wiki/Setup)
 - [Usage](https://github.com/brousalis/peteshow/wiki/Usage)
 - [Custom plugins](https://github.com/brousalis/peteshow/wiki/Custom-plugins)
