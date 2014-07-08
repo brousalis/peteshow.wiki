@@ -44,8 +44,6 @@ manually enable it using the `config.peteshow.enabled` flag. With Rails
 4.1 changes to sprockets, we must also add the files to the asset
 pipeline.
 
-Then you can use the helper in your application. 
-
 You can also make an initializer, `config/initializers/peteshow.rb`:
 
 ```ruby
