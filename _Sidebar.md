@@ -1,4 +1,5 @@
 - [Setup](https://github.com/brousalis/peteshow/wiki/Setup)
+- [Usage](https://github.com/brousalis/peteshow/wiki/Usage)
 - [Custom plugins](https://github.com/brousalis/peteshow/wiki/Custom-plugins)
 - [Customization](https://github.com/brousalis/peteshow/wiki/Customization)
 - [Change log](https://github.com/brousalis/peteshow/wiki/Change-log)
