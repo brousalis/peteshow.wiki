@@ -1,0 +1,5 @@
+- [Setup](https://github.com/brousalis/peteshow/wiki/Setup)
+- [Custom plugins](https://github.com/brousalis/peteshow/wiki/Custom-plugins)
+- [Customization](https://github.com/brousalis/peteshow/wiki/Customization)
+- [Change log](https://github.com/brousalis/peteshow/wiki/Change-log)
+- [Ruby on Rails](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails)
