@@ -1,9 +1,9 @@
+Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it after the main Peteshow library.
 
-
-### Basic plugin
+#### Basic plugin
 
 ```javascript
-options = {
+var options = {
 }
 
 $(function() {
@@ -11,37 +11,32 @@ $(function() {
 })
 ```
 
-### Overriding options
+#### Options options
 The following options exist and can be overridden: 
 <table>
   <tr>
     <th>Name</th><th>Default</th><th>Description</th>
   </tr>
   <tr>
-    <td>email_prefix</td><td>test-</td><td>Prefix for your generated email addresses. Random numbers are added to the end</td>
+    <td>emailPrefix</td><td>test-</td><td>Prefix for your generated email addresses. Random numbers are added to the end</td>
   </tr>
   <tr>
-    <td>email_domain</td><td>enova.com</td><td>The domain for your generated email addresses</td>
-  </tr>
-  <tr>
-    <td>menu_toggle_key</td><td>192 (~)</td><td>The key code used to toggle the Peteshow menu</td>
-  </tr>
-  <tr>
-    <td>full_toggle_key</td><td>80 (P)</td><td>The key code used to completely hide / show Peteshow</td>
+    <td>emailDomain</td><td>enova.com</td><td>The domain for your generated email addresses</td>
   </tr>
   <tr>
     <td>form</td><td>.registration,<br> .login, <br> .simple_form,</td><td>The ID or class of the form/forms you want to be filled out with Peteshow</td>
-  </td>
+  </tr>
+  <tr>
+    <td>blur</td><td>false</td><td>Triggers the .blur() event after filling out an input.</td>
+  </tr>
 </table>
 
 To override them, add them to the options hash of your plugin:
 
 ```javascript 
 options = {
-  email_domain : 'cashnetusa.com',
-  email_prefix : 'customer-',
-  menu_toggle_key   : '192', // not recommended
-  full_toggle_key   : '80', // not recommended
-  form         : '#login, .new_customer, .test_form'
+  emailDomain : 'cashnetusa.com',
+  emailPrefix : 'customer-',
+  form        : '#login, .new_customer, .test_form'
 }
 ```
