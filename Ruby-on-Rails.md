@@ -1,10 +1,10 @@
-#### Usage
+#### Helper usage
 
 ```ruby
 peteshow_include_tag if defined? peteshow_include_tag
 ```
 
-This will include the JS and CSS needed for peteshow. You can also give
+This will include the JS and CSS needed for Peteshow. You can also give
 it params such as:
 
 ```ruby
