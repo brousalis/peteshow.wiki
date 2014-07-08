@@ -29,3 +29,30 @@ end
 
 You can then utilize the `peteshow_include_tag` helper and
 `config.peteshow.enabled` flag. [Read more](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails) about how they work.
+
+#### Initializing
+
+In order to use the helper, you must first add to your
+`config/environments/development|test|staging.rb`:
+
+```ruby
+config.peteshow.enabled = true
+config.assets.precompile += %w( peteshow.js peteshow.css )
+```
+
+Peteshow is disabled by default (just incase...), so you have to
+manually enable it using the `config.peteshow.enabled` flag. With Rails
+4.1 changes to sprockets, we must also add the files to the asset
+pipeline.
+
+Then you can use the helper in your application. 
+
+You can also make an initializer, `config/initializers/peteshow.rb`:
+
+```ruby
+Peteshow.configure do |config|
+  config.enabled = true
+end
+```
+
+Just remember to make sure its disabled in your production environment config.
