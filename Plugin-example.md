@@ -14,9 +14,9 @@ var options = {
   },
 
   reuse : {
-    'input[name*=first_name]' : 'contract',
-    'input[name*=last_name]'  : 'contract',
-    'input[name*=birth_date]' : 'contract'
+    'input[name*=first_name]' : 'login',
+    'input[name*=last_name]'  : 'login',
+    'input[name*=birth_date]' : 'login'
   },
 
   ignore : [ 'optional_field' ],
