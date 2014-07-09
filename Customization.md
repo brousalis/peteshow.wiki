@@ -28,33 +28,37 @@
 
 
 ### <a name="rules"></a> Adding new rules to fill out forms
-To add or override support for specific inputs, you add a rules hash to the options. Remember, by default this ignores hidden inputs. Use force to fill out hidden inputs.
+To add or override support for specific inputs, you add a rules hash to the options. 
+
+> By default this **ignores** hidden inputs. Use [force](https://github.com/brousalis/peteshow/wiki/Customization/#force) to fill out hidden inputs.
 
 ```javascript
-ssn = function() {
-  var x = Peteshow.random_number(9)();
+function ssn() {
+  var x = Peteshow.randomNumber(9)(); // because its a lambda
   return function() {
     return x.substr(0, 3) + '01' + x.substr(5)
   }
-},
-options = {
+}
+
+var options = {
   rules : {
     'input[class=selector]' : 'value',
     'input[name*=ssn]'      : ssn(),
     'input[name^=selector]' : Faker.Name.firstName(),
-    '#name_of_input'        : Peteshow.random_number(5), // length
-    '#name_of_input'        : Peteshow.random_number(6, '0123'), // length, prefix
-    '#name_of_input'        : Peteshow.random_letters(5), // length
-    '#name_of_input'        : Peteshow.random_chars(5, 'asdf'), // length, chars
-    '#name_of_input'        : Peteshow.random_email(),
-    '#name_of_input'        : Peteshow.random_date(),
+    '#name_of_input'        : Peteshow.randomNumber(5), // length
+    '#name_of_input'        : Peteshow.randomNumber(6, '0123'), // length, prefix
+    '#name_of_input'        : Peteshow.randomLetters(5), // length
+    '#name_of_input'        : Peteshow.randomChars(5, 'asdf'), // length, chars
+    '#name_of_input'        : Peteshow.randomEmail(),
+    '#name_of_input'        : Peteshow.randomDate()
   }
 }
 ```
 
-As you can see, the value can either be a function or string, and you also have access to the [Faker.js](https://github.com/Marak/Faker.js/) library that is included in the peteshow core, as well as several helpers.
+As you can see, the value can either be a function or string, and you also have access to the [Faker.js](https://github.com/Marak/Faker.js/) library that is included in the Peteshow core, as well as several helpers.
 
-Another thing to notice is when we use a custom function, it is wise to wrap the return in a lambda (return function() { }), so that it uses a randomly generated value every time you 'Fill Out Forms'
+>  Another thing to notice is when we use a custom function, it is wise to wrap the > return in a lambda (return function() { }), so that it uses a randomly generated 
+> value every time you 'Fill Out Forms'
 
 ### <a name="special"></a> Special rules
 
