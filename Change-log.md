@@ -1,2 +1,2 @@
-##### July 3, 2014 [v0.1.0](https://github.com/brousalis/peteshow/tree/v0.1.0)
+##### July 3, 2014 [v0.7.3](https://github.com/brousalis/peteshow/tree/v0.7.3)
 + First alpha release
