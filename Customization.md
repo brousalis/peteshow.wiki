@@ -98,20 +98,8 @@ options = {
 }
 ```
 
-### <a name="reuse"></a> Reuse values on additional pages
-For situations where you need to reuse a value you have randomly generated, like signing the contract, you can use the reuse option:
 
-```javascript
-options = {
-  reuse : {
-    'input[name*=first_name]' : 'contract',
-    'input[name*=last_name]'  : 'contract',
-    'input[name*=birth]'      : 'contract'
-  }
-}
-```
-
-### <a name="commands"></a><a name="command_events"></a> 
+### <a name="force"></a><a name="command_events"></a> 
 
 ```javascript
 options = {
@@ -120,6 +108,17 @@ options = {
              
   command_events : function() {
 
+  }
+}
+```
+
+### <a name="force"></a> Force values of certain inputs
+For situations where you need to reuse a value you have randomly generated, like signing the contract, you can use the reuse option:
+
+```javascript
+options = {
+  force : {
+    'input[type=hidden]' : 'asdf'
   }
 }
 ```
