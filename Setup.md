@@ -39,7 +39,7 @@ config.peteshow.enabled = true
 config.assets.precompile += %w( peteshow.min.js peteshow.css )
 ```
 
-If you have a custom plugin in `vendor/assets/javascripts/peteshow.custom.js` change the line above to:
+If you have a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins) in `vendor/assets/javascripts/peteshow.custom.js` change the line above to:
 
 ```ruby
 config.assets.precompile += %w( peteshow.min.js peteshow.custom.js peteshow.css )
