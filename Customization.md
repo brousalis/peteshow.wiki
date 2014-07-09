@@ -69,7 +69,7 @@ You can add special rules which may not fit the convention above, but will also 
 
 ```javascript
 options = {
-  special_rules : function() {
+  special: function() {
     if ($('.extra_div').length) {
       $('input[name*=first_name]').val($('input[name*=last_name]').val())
     }
@@ -111,9 +111,6 @@ options = {
   filter: ['unemployed', 'value']
 }
 ```
-
-
-
 
 ### <a name="events"></a> Adding init events
 
