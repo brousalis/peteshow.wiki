@@ -22,9 +22,6 @@
     <td><a href="#commands">commands</a></td><td>Used to add additional menu items</td>
   </tr>
   <tr>
-    <td><a href="#command_events">command_events</a></td><td>Used to add control additional menu items added with `commands`</td>
-  </tr>
-  <tr>
     <td><a href="#events">events</a></td><td>Used in the off chance you need to add extra javascript on Peteshow's init</td>
   </tr>
 </table>
@@ -93,7 +90,7 @@ to the list, you can do so by:
 
 ```javascript
 options = {
-  filter_select : ['unemployed', 'value']
+  filter: ['unemployed', 'value']
 }
 ```
 
@@ -110,8 +107,7 @@ options = {
 }
 ```
 
-### <a name="commands"></a><a name="command_events"></a> Adding additional menu options
-To add new menu options to your plugin, add the following to your options hash:
+### <a name="commands"></a><a name="command_events"></a> 
 
 ```javascript
 options = {
@@ -119,20 +115,25 @@ options = {
              "<li><a href='#' id='test-command2'>Test2</a></li>",
              
   command_events : function() {
-    $('#test-command').on('click', function(){ 
-      alert(1) 
-    })
+
   }
 }
 ```
 
 ### <a name="events"></a> Adding init events
-In the off chance you need to perform some additional javascript on init, add it to the events hash:
+
+In the off chance you need to perform some additional javascript on init, add it to the events hash.
+
+To bind events to the commands you add in the `commands` option, add them here.
 
 ```javascript
 options = {
   events : function() {
     console.log('loaded');
+
+    $('#test-command').on('click', function(){ 
+      alert(1) 
+    })
   }
 }
 ```
