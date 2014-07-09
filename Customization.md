@@ -7,7 +7,7 @@
     <td><a href="#rules">rules</a></td><td>The pairing of input to value you want to be executed when filling out forms. These ignore hidden inputs</td>
   </tr>
   <tr>
-    <td><a href="#special_rules">special_rules</a></td><td>Called after the rules and can include custom javascript</td>
+    <td><a href="#special">special</a></td><td>Called after the rules and can include custom javascript</td>
   </tr>
   <tr>
     <td><a href="#ignore">ignore</a></td><td>An array of input IDs you wish to have fill out forms ignore</td>
@@ -59,7 +59,7 @@ As you can see, the value can either be a function or string, and you also have 
 
 Another thing to notice is when we use a custom function, it is wise to wrap the return in a lambda (return function() { }), so that it uses a randomly generated value every time you 'Fill Out Forms'
 
-### <a name="special_rules"></a> Special rules
+### <a name="special"></a> Special rules
 
 You can add special rules which may not fit the convention above, but will also be called when filling out forms. You can put any javascript in here.
 
@@ -87,7 +87,7 @@ options = {
 Notice it is an array of strings, where the string is the _ID_ of your element. 
 
 
-### <a name="filter_select"></a> Ignoring select values 
+### <a name="filter"></a> Ignoring select values 
 When filling out forms, 'select' and 'other' are ignored for selectboxes. If you want to add more
 to the list, you can do so by:
 
