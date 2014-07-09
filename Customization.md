@@ -16,6 +16,9 @@
     <td><a href="#force">force</a></td><td>Similar to rules, but can be used for hidden inputs</td>
   </tr>
   <tr>
+    <td><a href="#filter">filter</a></td><td>Filters out options fromselect boxes</td>
+  </tr>
+  <tr>
     <td><a href="#reuse">reuse</a></td><td>Define input selectors to be saved and reused on certain URLs</td>
   </tr>
   <tr>
@@ -88,6 +91,17 @@ options = {
 Notice it is an array of strings, where the string is the _ID_ of your element. 
 
 
+### <a name="force"></a> Force values of certain inputs
+For situations where you need to reuse a value you have randomly generated, like signing the contract, you can use the reuse option:
+
+```javascript
+options = {
+  force : {
+    'input[type=hidden]' : 'asdf'
+  }
+}
+```
+
 ### <a name="filter"></a> Ignoring select values 
 When filling out forms, 'select' and 'other' are ignored for selectboxes. If you want to add more
 to the list, you can do so by:
@@ -99,29 +113,7 @@ options = {
 ```
 
 
-### <a name="force"></a><a name="command_events"></a> 
 
-```javascript
-options = {
-  commands : "<li><a href='#' id='test-command'>Test</a></li>" +
-             "<li><a href='#' id='test-command2'>Test2</a></li>",
-             
-  command_events : function() {
-
-  }
-}
-```
-
-### <a name="force"></a> Force values of certain inputs
-For situations where you need to reuse a value you have randomly generated, like signing the contract, you can use the reuse option:
-
-```javascript
-options = {
-  force : {
-    'input[type=hidden]' : 'asdf'
-  }
-}
-```
 
 ### <a name="events"></a> Adding init events
 
