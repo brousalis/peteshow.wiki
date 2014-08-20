@@ -38,8 +38,8 @@ options = {
 
 Name                  |  Description
 ----------------------|---------------------------------------------------------------
-[rules](#rules)       | The pairing of input to value you want to be executed when filling out forms. These ignore hidden inputs
-[special](#special)   | Called after the rules and can include custom javascript
+[rules](#rules)       | A hash of selectors to value that you want to be executed when filling out forms. It ignores hidden inputs
+[special](#special)   | Called after the rules are applied and can include custom javascript
 [ignore](#ignore)     | An array of input IDs you wish to have fill out forms ignore
 [force](#force)       | Similar to rules, but can be used for hidden inputs
 [filters](#filter)    | Filters out options from select boxes
