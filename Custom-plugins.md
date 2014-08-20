@@ -3,10 +3,23 @@ Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it
 > **NOTE:** If you are using Rails, create the file in your `vendor/assets/javascripts` folder. This avoids issues with the asset pipeline. 
 > You can also put `//= stub 'peteshow.min.js'` if you see Peteshow is being included.
 
-#### Basic plugin
+## Basic plugin
 
 ```javascript
 var options = {
+  emailPrefix : 'test-',
+  emailDomain : 'example.com',
+  form        : '',
+  blur        : false,
+  cookies     : false,
+  rules       : {},
+  ignore      : [],
+  filter      : [],
+  force       : {},
+  reuse       : {},
+  commands    : '',
+  special     : function(){},
+  events      : function(){},
 }
 
 $(function() {
@@ -14,68 +27,39 @@ $(function() {
 })
 ```
 
-#### Options options
+#### Options
 The following options exist and can be overridden: 
-<table>
-  <tr>
-    <th>Name</th><th>Default</th><th>Description</th>
-  </tr>
-  <tr>
-    <td>emailPrefix</td><td>test-</td><td>Prefix for your generated email addresses. Random numbers are added to the end</td>
-  </tr>
-  <tr>
-    <td>emailDomain</td><td>enova.com</td><td>The domain for your generated email addresses</td>
-  </tr>
-  <tr>
-    <td>form</td><td>.registration,<br> .login, <br> .simple_form,</td><td>The ID or class of the form/forms you want to be filled out with Peteshow</td>
-  </tr>
-  <tr>
-    <td>blur</td><td>false</td><td>Triggers the .blur() event after filling out an input.</td>
-  </tr>
-</table>
+
+Name           | Description
+---------------|---------------
+`emailPrefix`  | Prefix for your generated email addresses. Random numbers are added to the end
+`emailDomain`  | The domain for your generated email addresses
+`form`         | The jQuery selector of the form/forms you want to be filled out
+`blur`         | Triggers blur() event after filling out an input.
+`cookies`      | Store saved fields (from [`reuse`](#reuse)) in cookies rather than localStorage
 
 To override them, add them to the options hash of your plugin:
 
 ```javascript 
 options = {
-  emailDomain : 'cashnetusa.com',
+  emailDomain : 'google.com',
   emailPrefix : 'customer-',
   form        : '#login, .new_customer, .test_form'
 }
 ```
 
-[Read more](https://github.com/brousalis/peteshow/wiki/Custom-plugins/) about how to customize the functionality of Peteshow using the options hash.
-
 ### Features
-<table>
-  <tr>
-    <th>Name</th><th>Description</th>
-  </tr>
-  <tr>
-    <td><a href="#rules">rules</a></td><td>The pairing of input to value you want to be executed when filling out forms. These ignore hidden inputs</td>
-  </tr>
-  <tr>
-    <td><a href="#special">special</a></td><td>Called after the rules and can include custom javascript</td>
-  </tr>
-  <tr>
-    <td><a href="#ignore">ignore</a></td><td>An array of input IDs you wish to have fill out forms ignore</td>
-  </tr>
-  <tr>
-    <td><a href="#force">force</a></td><td>Similar to rules, but can be used for hidden inputs</td>
-  </tr>
-  <tr>
-    <td><a href="#filter">filter</a></td><td>Filters out options fromselect boxes</td>
-  </tr>
-  <tr>
-    <td><a href="#reuse">reuse</a></td><td>Define input selectors to be saved and reused on certain URLs</td>
-  </tr>
-  <tr>
-    <td><a href="#commands">commands</a></td><td>Used to add additional menu items</td>
-  </tr>
-  <tr>
-    <td><a href="#events">events</a></td><td>Used in the off chance you need to add extra javascript on Peteshow's init</td>
-  </tr>
-</table>
+
+Name                |  Description
+--------------------|---------------------------------------------------------------
+[`rules`](#rules)     | The pairing of input to value you want to be executed when filling out forms. These ignore hidden inputs
+[`special`](#special) | Called after the rules and can include custom javascript
+[`ignore`](#ignore)   | An array of input IDs you wish to have fill out forms ignore
+[`force`](#force)     | Similar to rules, but can be used for hidden inputs
+[`filters`](#filter)  | Filters out options fromselect boxes
+[`reuse`](#reuse)     | Define input selectors to be saved and reused on certain URLs
+[`commands`](#commands) | Used to add additional menu items
+[`events`](#events)   |Used in the off chance you need to add extra javascript on Peteshow's init
 
 
 ### <a name="rules"></a> Adding new rules to fill out forms
