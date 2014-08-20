@@ -6,19 +6,6 @@ Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it
 
 ```javascript
 var options = {
-  emailPrefix : 'test-',
-  emailDomain : 'example.com',
-  form        : '',
-  blur        : false,
-  cookies     : false,
-  rules       : {},
-  ignore      : [],
-  filter      : [],
-  force       : {},
-  reuse       : {},
-  commands    : '',
-  special     : function(){},
-  events      : function(){},
 }
 
 $(function() {
@@ -90,8 +77,8 @@ var options = {
 
 As you can see, the value can either be a function or string, and you also have access to the [Faker.js](https://github.com/Marak/Faker.js/) library that is included in the Peteshow core, as well as several helpers.
 
->  **NOTE:** Another thing to notice is when we use a custom function, it is wise to wrap the > return in a lambda (return function() { }), so that it uses a randomly generated 
-> value every time you 'Fill Out Forms'
+>  **NOTE:** Another thing to notice is when we use a custom function, it is wise to wrap the return in a lambda (`return function() { ... }`), so that it uses a randomly generated 
+> value every time you fill out forms
 
 ### <a name="special"></a> Special rules
 
@@ -118,7 +105,7 @@ options = {
 }
 ```
 
-Notice it is an array of strings, where the string is the _ID_ of your element. 
+Notice it is an array of strings, where the string is the `ID` of your element. 
 
 
 ### <a name="force"></a> Force values of certain inputs
