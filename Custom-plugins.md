@@ -83,11 +83,9 @@ As you can see, the value can either be a function or string, and you also have 
 You can add special rules which may not fit the convention above, but will also be called when filling out forms. You can put any javascript in here.
 
 ```javascript
-options = {
-  special: function() {
-    if ($('.extra_div').length) {
-      $('input[name*=first_name]').val($('input[name*=last_name]').val())
-    }
+special: function() {
+  if ($('.extra_div').length) {
+    $('input[name*=first_name]').val($('input[name*=last_name]').val())
   }
 }
 ```
@@ -96,11 +94,9 @@ options = {
 If you want to have Peteshow ignore a specific field, add the following to your plugin:
 
 ```javascript
-options = {
-  ignore : [
-    'registration_company_name'
-  ]
-}
+ignore : [
+  'registration_company_name'
+]
 ```
 
 Notice it is an array of strings, where the string is the `ID` of your element. 
@@ -110,10 +106,8 @@ Notice it is an array of strings, where the string is the `ID` of your element.
 Useful for situations where you need to force a value that may be hidden
 
 ```javascript
-options = {
-  force : {
-    'input[type=hidden]' : 'asdf'
-  }
+force : {
+  'input[type=hidden]' : 'asdf'
 }
 ```
 
@@ -122,9 +116,7 @@ By default When filling out forms, `select` and `other` are ignored for selects.
 to the list, you can do so by:
 
 ```javascript
-options = {
-  filter: ['unemployed', 'value']
-}
+filter: ['value']
 ```
 
 #### <a name="events"></a> Init events
@@ -134,13 +126,10 @@ In the off chance you need to perform some additional javascript on init, add it
 To bind events to the commands you add in the [commands](#commands) option, add them here.
 
 ```javascript
-options = {
-  events : function() {
-    console.log('loaded');
-
-    $('#test-command').on('click', function(){ 
-      alert(1) 
-    })
-  }
+events : function() {
+  console.log('loaded');
+  $('#test-command').on('click', function(){ 
+    alert(1) 
+  })
 }
 ```
