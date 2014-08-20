@@ -29,7 +29,6 @@ $(function() {
 ```
 
 ### Options
-The following options exist and can be overridden: 
 
 Name           | Description
 ---------------|---------------
