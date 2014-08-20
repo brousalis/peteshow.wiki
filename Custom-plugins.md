@@ -79,10 +79,10 @@ var options = {
     'input[class=selector]' : 'value',
     'input[name*=ssn]'      : ssn(),
     'input[name^=selector]' : Faker.Name.firstName(),
-    '#name_of_input'        : Peteshow.randomNumber(5), // length
-    '#name_of_input'        : Peteshow.randomNumber(6, '0123'), // length, prefix
-    '#name_of_input'        : Peteshow.randomLetters(5), // length
-    '#name_of_input'        : Peteshow.randomChars(5, 'asdf'), // length, chars
+    '#name_of_input'        : Peteshow.randomNumber(5), 
+    '#name_of_input'        : Peteshow.randomNumber(6, '0123'),
+    '#name_of_input'        : Peteshow.randomLetters(5),
+    '#name_of_input'        : Peteshow.randomChars(5, 'asdf'),
     '#name_of_input'        : Peteshow.randomEmail(),
     '#name_of_input'        : Peteshow.randomDate()
   }
