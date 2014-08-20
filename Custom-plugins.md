@@ -4,6 +4,8 @@ Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it
 
 ## Basic plugin
 
+The default options are listed below. None are necessary for your custom plugin.
+
 ```javascript
 var options = {
   emailPrefix : 'test-',
