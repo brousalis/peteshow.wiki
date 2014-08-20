@@ -1,4 +1,4 @@
-If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins/), you can manually initialize Peteshow using the javascript console or manually.
+If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins/), you can manually initialize Peteshow using the commands below.
 
 ## API
 
