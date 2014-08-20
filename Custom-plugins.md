@@ -63,7 +63,7 @@ Name                  |  Description
 ### <a name="rules"></a> Adding new rules to fill out forms
 To add or override support for specific inputs, you add a rules hash to the options. 
 
-> By default this **ignores** hidden inputs. Use [force](https://github.com/brousalis/peteshow/wiki/Customization/#force) to fill out hidden inputs.
+> **NOTE:** By default this **ignores** hidden inputs. Use [force](https://github.com/brousalis/peteshow/wiki/Customization/#force) to fill out hidden inputs.
 
 ```javascript
 function ssn() {
@@ -90,7 +90,7 @@ var options = {
 
 As you can see, the value can either be a function or string, and you also have access to the [Faker.js](https://github.com/Marak/Faker.js/) library that is included in the Peteshow core, as well as several helpers.
 
->  Another thing to notice is when we use a custom function, it is wise to wrap the > return in a lambda (return function() { }), so that it uses a randomly generated 
+>  **NOTE:** Another thing to notice is when we use a custom function, it is wise to wrap the > return in a lambda (return function() { }), so that it uses a randomly generated 
 > value every time you 'Fill Out Forms'
 
 ### <a name="special"></a> Special rules
