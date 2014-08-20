@@ -13,7 +13,7 @@ $(function() {
 })
 ```
 
-#### Options
+### Options
 The following options exist and can be overridden: 
 
 Name           | Description
@@ -47,7 +47,7 @@ Name                  |  Description
 [commands](#commands) | Used to add additional menu items
 [events](#events)     | Used in the off chance you need to add extra javascript on Peteshow's init
 
-### <a name="rules"></a> Rules
+#### <a name="rules"></a> Rules
 To add or override support for specific inputs, you add a rules hash to the options. 
 
 > **NOTE:** By default this **ignores** hidden inputs. Use [force](https://github.com/brousalis/peteshow/wiki/Customization/#force) to fill out hidden inputs.
@@ -65,22 +65,21 @@ var options = {
     'input[class=selector]' : 'value',
     'input[name*=ssn]'      : ssn(),
     'input[name^=selector]' : Faker.Name.firstName(),
+    'select[id="dob"]'      : Peteshow.randomDate()
     '#name_of_input'        : Peteshow.randomNumber(5), 
     '#name_of_input'        : Peteshow.randomNumber(6, '0123'),
     '#name_of_input'        : Peteshow.randomLetters(5),
     '#name_of_input'        : Peteshow.randomChars(5, 'asdf'),
     '#name_of_input'        : Peteshow.randomEmail(),
-    '#name_of_input'        : Peteshow.randomDate()
   }
 }
 ```
 
 As you can see, the value can either be a function or string, and you also have access to the [Faker.js](https://github.com/Marak/Faker.js/) library that is included in the Peteshow core, as well as several helpers.
 
->  **NOTE:** Another thing to notice is when we use a custom function, it is wise to wrap the return in a lambda (`return function() { ... }`), so that it uses a randomly generated 
-> value every time you fill out forms
+>  **NOTE:** When using a custom function, it is wise to wrap the return in a lambda (`return function() { ... }`) like above, so that it is randomly generated value every time you fill out forms
 
-### <a name="special"></a> Special rules
+#### <a name="special"></a> Special rules
 
 You can add special rules which may not fit the convention above, but will also be called when filling out forms. You can put any javascript in here.
 
@@ -94,7 +93,7 @@ options = {
 }
 ```
 
-### <a name="ignore"></a> Ignoring fields
+#### <a name="ignore"></a> Ignoring fields
 If you want to have Peteshow ignore a specific field, add the following to your plugin:
 
 ```javascript
@@ -108,8 +107,8 @@ options = {
 Notice it is an array of strings, where the string is the `ID` of your element. 
 
 
-### <a name="force"></a> Force values of certain inputs
-For situations where you need to reuse a value you have randomly generated, like signing the contract, you can use the reuse option:
+#### <a name="force"></a> Force values of certain inputs
+Useful for situations where you need to force a value that may be hidden
 
 ```javascript
 options = {
@@ -119,8 +118,8 @@ options = {
 }
 ```
 
-### <a name="filter"></a> Ignoring select values 
-When filling out forms, 'select' and 'other' are ignored for selectboxes. If you want to add more
+#### <a name="filter"></a> Ignoring select values 
+By default When filling out forms, `select` and `other` are ignored for selects. If you want to add more
 to the list, you can do so by:
 
 ```javascript
@@ -129,11 +128,11 @@ options = {
 }
 ```
 
-### <a name="events"></a> Adding init events
+#### <a name="events"></a> Init events
 
 In the off chance you need to perform some additional javascript on init, add it to the events hash.
 
-To bind events to the commands you add in the `commands` option, add them here.
+To bind events to the commands you add in the [commands](#commands) option, add them here.
 
 ```javascript
 options = {
