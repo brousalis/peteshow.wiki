@@ -4,7 +4,7 @@ If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wik
 
 #### Peteshow.init()
 
-Adds the seen above menu to the top left of your page. Press backtick <code>`</code> to toggle the menu.
+Adds the menu to the top left of your page. Press backtick <code>`</code> to toggle the menu.
 
 #### Peteshow.fillOutForms()
 
