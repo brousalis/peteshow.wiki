@@ -2,7 +2,7 @@ Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it
 
 > **NOTE:** If you are using Rails, create the file in your `vendor/assets/javascripts` folder. This avoids issues with the asset pipeline. <br>Add `//= stub 'peteshow.custom.js'` to your manifest if you see Peteshow is being included.
 
-To see an example of what a custom plugin might look like, [click here](https://github.com/brousalis/peteshow/wiki/Plugin-example)
+To see an example of what a custom plugin might look like, [click here](https://github.com/brousalis/peteshow/wiki/Plugin-example).
 ## Basic plugin
 
 The default options are listed below. None are necessary for your custom plugin.
