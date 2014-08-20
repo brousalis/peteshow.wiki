@@ -36,7 +36,7 @@ Methods             | Description
 --------------------|------------------------------------------------
 `storage.clear()`             | Clears saved fields from cookies and localstorage
 `storage.get()`               | Prints out the saved fields used in the `reuse` option
-`storage.set(hash)`           | Sets either cookie or localstorage, takes a hash
+`storage.set(hash)`           | Sets either cookie or localstorage with saved fields
 
 ## Keybindings
 
