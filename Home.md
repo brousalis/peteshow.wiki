@@ -8,9 +8,13 @@
 Also specific pages for frameworks:
 - [Ruby on Rails](https://github.com/brousalis/peteshow/wiki/Ruby-on-Rails)
 
+
+
 ### Further notes
 [![enova](https://www.enova.com/wp-content/uploads/2014/01/Enova-logo.jpg)](http://www.enova.com)
 
 Developed by [Pete Brousalis](http://twitter.com/brousalis) in his spare time for use at [Enova](http://www.enova.com/) in Chicago, IL.
 
-Special thanks to Matthew Bergman & Marak Squires for [Faker.js](http://github.com/marak/Faker.js/), and Adam Gschwender for [jquery.formatDateTime](https://github.com/agschwender/jquery.formatDateTime), both included with Peteshow.
+Special thanks to Matthew Bergman & Marak Squires for [Faker.js](http://github.com/marak/Faker.js/), Adam Gschwender for [jquery.formatDateTime](https://github.com/agschwender/jquery.formatDateTime), Klaus Hartl for [jquery.cookie](https://github.com/carhartl/jquery-cookie), all used by Peteshow.
+
+And especially Donnie Hall for creating the original `Peepshow`
