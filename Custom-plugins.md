@@ -36,7 +36,7 @@ Name           | Description
 `emailDomain`  | The domain for your generated email addresses
 `form`         | The jQuery selector of the form/forms you want to be filled out
 `blur`         | Triggers blur() event after filling out an input.
-`cookies`      | Store saved fields (from [`reuse`](#reuse)) in cookies rather than localStorage
+`cookies`      | Store saved fields (from [reuse](#reuse)) in cookies rather than localStorage
 
 To override them, add them to the options hash of your plugin:
 
@@ -50,17 +50,16 @@ options = {
 
 ### Features
 
-Name                |  Description
---------------------|---------------------------------------------------------------
-[`rules`](#rules)     | The pairing of input to value you want to be executed when filling out forms. These ignore hidden inputs
-[`special`](#special) | Called after the rules and can include custom javascript
-[`ignore`](#ignore)   | An array of input IDs you wish to have fill out forms ignore
-[`force`](#force)     | Similar to rules, but can be used for hidden inputs
-[`filters`](#filter)  | Filters out options fromselect boxes
-[`reuse`](#reuse)     | Define input selectors to be saved and reused on certain URLs
-[`commands`](#commands) | Used to add additional menu items
-[`events`](#events)   |Used in the off chance you need to add extra javascript on Peteshow's init
-
+Name                  |  Description
+----------------------|---------------------------------------------------------------
+[rules](#rules)       | The pairing of input to value you want to be executed when filling out forms. These ignore hidden inputs
+[special](#special)   | Called after the rules and can include custom javascript
+[ignore](#ignore)     | An array of input IDs you wish to have fill out forms ignore
+[force](#force)       | Similar to rules, but can be used for hidden inputs
+[filters](#filter)    | Filters out options from select boxes
+[reuse](#reuse)       | Define input selectors to be saved and reused on certain URLs
+[commands](#commands) | Used to add additional menu items
+[events](#events)     | Used in the off chance you need to add extra javascript on Peteshow's init
 
 ### <a name="rules"></a> Adding new rules to fill out forms
 To add or override support for specific inputs, you add a rules hash to the options. 
