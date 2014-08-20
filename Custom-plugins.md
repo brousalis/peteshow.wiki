@@ -1,6 +1,6 @@
 Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it after the main Peteshow library.
 
-> **NOTE:** If you are using Rails, create the file in your `vendor/assets/javascripts` folder. This avoids issues with the asset pipeline. <br> Add `//= stub 'peteshow.min.js'` to your manifest if you see Peteshow is being included.
+> **NOTE:** If you are using Rails, create the file in your `vendor/assets/javascripts` folder. This avoids issues with the asset pipeline. <br> Add `//= stub 'peteshow.custom.js'` to your manifest if you see Peteshow is being included.
 
 ## Basic plugin
 
