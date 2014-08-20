@@ -1,4 +1,4 @@
-Copy [`dist/peteshow.min.js`](https://github.com/brousalis/peteshow/blob/master/dist/peteshow.min.js) and [`dist/peteshow.css`](https://github.com/brousalis/peteshow/blob/master/dist/peteshow.css) and add them to your app.
+Download [`dist/peteshow.min.js`](https://github.com/brousalis/peteshow/blob/master/dist/peteshow.min.js) and [`dist/peteshow.css`](https://github.com/brousalis/peteshow/blob/master/dist/peteshow.css) and add them to your app.
 
 ```html
 <script src="peteshow.min.js"></script>
