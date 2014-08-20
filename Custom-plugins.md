@@ -126,13 +126,24 @@ force : {
 }
 ```
 
-#### <a name="filter"></a> Ignoring select values 
+#### <a name="filter"></a> Filtering select values 
 By default When filling out forms, `select` and `other` are ignored for selects. If you want to add more
 to the list, you can do so by:
 
 ```javascript
 filter: ['value']
 ```
+
+#### <a name="reuse"></a> Reusing saved values
+There are some cases when you need to reuse a value on another page instead of randomly generating a new one. Use the `reuse` option for this functionality.
+
+```javascript
+reuse: {
+  'input[name=first_name]' : '/login',
+}
+```
+
+By default, this will store the value into localStorage and reuse it on `/login` (it greps the URL). If for some reason you need to use cookies instead of localStorage, add `cookies: true` to your init options hash (this is useful for cross-domain functionality).
 
 #### <a name="events"></a> Init events
 
