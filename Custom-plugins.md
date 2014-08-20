@@ -44,7 +44,6 @@ Name                  |  Description
 [force](#force)       | Similar to rules, but can be used for hidden inputs
 [filters](#filter)    | Filters out options from select boxes
 [reuse](#reuse)       | Define input selectors to be saved and reused on certain URLs
-[commands](#commands) | Used to add additional menu items
 [events](#events)     | Used in the off chance you need to add extra javascript on Peteshow's init
 
 #### <a name="rules"></a> Rules
