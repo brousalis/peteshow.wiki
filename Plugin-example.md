@@ -19,7 +19,7 @@ var options = {
     'input[name*=birth_date]' : 'login'
   },
 
-  ignore : [ 'optional_field' ],
+  ignore : ['optional_field'],
 
   blur : true,
 
