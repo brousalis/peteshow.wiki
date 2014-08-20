@@ -25,7 +25,7 @@ Methods             | Description
 `destroy()`                   | Removes the Peteshow menu from the dom
 `hide()`                      | Hides the Peteshow menu
 `show()`                      | Shows the Peteshow menu
-`formatDate(format, Date)`    | Returns a string with the specified format `formatDate('yy-mm-dd', new Date)`
+`formatDate(format, Date)`    | Returns a string with the specified format
 `randomChars(length, chars)`  | Returns a string made up of specific characters
 `randomDate(format)`          | Returns a random date string
 `randomEmail()`               | Returns a random email, customized using init options
