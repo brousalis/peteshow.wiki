@@ -6,6 +6,19 @@ Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it
 
 ```javascript
 var options = {
+  emailPrefix : 'test-',
+  emailDomain : 'example.com',
+  form        : '',
+  blur        : false,
+  cookies     : false,
+  rules       : {},
+  ignore      : [],
+  filter      : [],
+  force       : {},
+  reuse       : {},
+  commands    : '',
+  special     : function(){},
+  events      : function(){},
 }
 
 $(function() {
