@@ -30,7 +30,7 @@ Methods             | Description
 `randomNumber(length)`        | Returns a random number, you can pass an optional prefix
 `randomNumberRange(min,max)`  | Returns a number between `min` and `max`
 
-To access the stored values used in the `reuse` option, use `Peteshow.storage`:
+To access the stored values used in the [reuse](https://github.com/brousalis/peteshow/wiki/Custom-plugins#reuse) option, use `Peteshow.storage`:
 
 Methods             | Description
 --------------------|------------------------------------------------
