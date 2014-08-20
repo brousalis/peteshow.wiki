@@ -14,6 +14,8 @@ Using the [default rules](https://github.com/brousalis/peteshow/blob/master/src/
 
 Does the same as above, but also submits the form. Press `q` to call this method.
 
+---
+
 It also has several other methods exposed:
 
 Methods             | Description
