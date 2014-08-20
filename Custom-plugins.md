@@ -47,7 +47,7 @@ Name                  |  Description
 [commands](#commands) | Used to add additional menu items
 [events](#events)     | Used in the off chance you need to add extra javascript on Peteshow's init
 
-### <a name="rules"></a> Adding new rules to fill out forms
+### <a name="rules"></a> Rules
 To add or override support for specific inputs, you add a rules hash to the options. 
 
 > **NOTE:** By default this **ignores** hidden inputs. Use [force](https://github.com/brousalis/peteshow/wiki/Customization/#force) to fill out hidden inputs.
