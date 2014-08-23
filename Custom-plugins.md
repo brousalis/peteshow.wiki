@@ -109,11 +109,13 @@ special: function() {
 If you want to have Peteshow ignore a specific field, add the following to your plugin:
 
 ```javascript
-ignore : ['input[name*="name"]', '#first_name']
+ignore : [
+  'input[name*="name"]',
+  '#first_name'
+]
 ```
 
-Notice it is an array of strings, where the string is the `ID` of your element. 
-
+Notice it is an array of selector strings. Read more about [jQuery selectors](http://api.jquery.com/category/selectors/).
 
 #### <a name="force"></a> Force values of certain inputs
 Useful for situations where you need to force a value that may be hidden
