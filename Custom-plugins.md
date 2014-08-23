@@ -55,7 +55,7 @@ Name                  |  Description
 ----------------------|---------------------------------------------------------------
 [rules](#rules)       | A hash of selectors to values that you want to be used when filling out forms. It ignores hidden inputs
 [special](#special)   | Called after the rules are applied and can include custom javascript
-[ignore](#ignore)     | An array of input IDs you wish to have fill out forms ignore
+[ignore](#ignore)     | An array of selectors you wish to have fill out forms ignore
 [force](#force)       | Similar to rules, but can be used for hidden inputs
 [filters](#filter)    | Filters out options from select boxes
 [reuse](#reuse)       | Define input selectors to be saved and reused on certain URLs
