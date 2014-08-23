@@ -109,9 +109,7 @@ special: function() {
 If you want to have Peteshow ignore a specific field, add the following to your plugin:
 
 ```javascript
-ignore : [
-  'registration_company_name'
-]
+ignore : ['input[name*="name"]', '#first_name']
 ```
 
 Notice it is an array of strings, where the string is the `ID` of your element. 
