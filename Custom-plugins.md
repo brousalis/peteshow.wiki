@@ -17,6 +17,7 @@ var options = {
   rules       : {},
   ignore      : [],
   filter      : [],
+  visibleOnly : false,
   force       : {},
   reuse       : {},
   commands    : '',
@@ -132,6 +133,13 @@ to the list, you can do so by:
 
 ```javascript
 filter: ['value']
+```
+
+#### <a name="visibleOnly"></a> Only filling visible inputs
+By default When filling out forms, all inputs are filled in, even if they are not visible. Set this option to `true` to fill in only visible inputs.
+
+```javascript
+visibleOnly: `bool`
 ```
 
 #### <a name="reuse"></a> Reusing saved values
