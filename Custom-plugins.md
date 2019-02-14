@@ -2,7 +2,7 @@ Create a file named `peteshow.*.js`, such as `peteshow.custom.js` and include it
 
 > **NOTE:** If you are using Rails, create the file in your `vendor/assets/javascripts` folder. This avoids issues with the asset pipeline. <br>Add `//= stub 'peteshow.custom.js'` to your manifest if you see Peteshow is being included.
 
-To see an example of what a custom plugin might look like, [click here](https://github.com/brousalis/peteshow/wiki/Plugin-example).
+To see an example of what a custom plugin might look like, [click here](https://git.enova.com/brazil/peteshow/wiki/Plugin-example).
 ## Basic plugin
 
 The default options are listed below. None are necessary for your custom plugin.
@@ -16,8 +16,8 @@ var options = {
   cookies     : false,
   rules       : {},
   ignore      : [],
+  isVisible   : false
   filter      : [],
-  visibleOnly : false,
   force       : {},
   reuse       : {},
   commands    : '',
@@ -42,7 +42,7 @@ Name           | Description
 
 To override them, add them to the options hash of your plugin:
 
-```javascript 
+```javascript
 options = {
   emailDomain : 'google.com',
   emailPrefix : 'customer-',
@@ -57,15 +57,16 @@ Name                  |  Description
 [rules](#rules)       | A hash of selectors to values that you want to be used when filling out forms. It ignores hidden inputs
 [special](#special)   | Called after the rules are applied and can include custom javascript
 [ignore](#ignore)     | An array of selectors you wish to have fill out forms ignore
+[visibleOnly](#visibleOnly)    | Filters out options from select boxes
 [force](#force)       | Similar to rules, but can be used for hidden inputs
 [filters](#filter)    | Filters out options from select boxes
 [reuse](#reuse)       | Define input selectors to be saved and reused on certain URLs
 [events](#events)     | Used in the off chance you need to add extra javascript on Peteshow's init
 
 #### <a name="rules"></a> Rules
-To add or override support for specific inputs, you add a rules hash to the options. 
+To add or override support for specific inputs, you add a rules hash to the options.
 
-> **NOTE:** By default this **ignores** hidden inputs. Use [force](https://github.com/brousalis/peteshow/wiki/Customization/#force) to fill out hidden inputs.
+> **NOTE:** By default this **ignores** hidden inputs. Use [force](https://git.enova.com/brazil/peteshow/wiki/Customization/#force) to fill out hidden inputs.
 
 ```javascript
 function ssn() {
@@ -81,7 +82,7 @@ var options = {
     'input[name*=ssn]'      : ssn(),
     'input[name^=selector]' : Faker.Name.firstName(),
     'select[id="dob"]'      : Peteshow.randomDate()
-    '#name_of_input'        : Peteshow.randomNumber(5), 
+    '#name_of_input'        : Peteshow.randomNumber(5),
     '#name_of_input'        : Peteshow.randomNumber(6, '0123'),
     '#name_of_input'        : Peteshow.randomLetters(5),
     '#name_of_input'        : Peteshow.randomChars(5, 'asdf'),
@@ -115,8 +116,16 @@ ignore : [
   '#first_name'
 ]
 ```
+*Note* these selectors should target inputs, not their parents.
 
-Notice it is an array of selector strings. Read more about [jQuery selectors](http://api.jquery.com/category/selectors/).
+#### <a name="visibleOnly"></a> Filling in Only visible fields
+If you want Peteshow to only fill in visible fields, add the following to your plugin:
+
+```javascript
+visibleOnly: true
+```
+
+[Definition of visible.](https://api.jquery.com/visible-selector/) Hidden fields are still filled in.
 
 #### <a name="force"></a> Force values of certain inputs
 Useful for situations where you need to force a value that may be hidden
@@ -127,19 +136,12 @@ force : {
 }
 ```
 
-#### <a name="filter"></a> Filtering select values 
+#### <a name="filter"></a> Filtering select values
 By default When filling out forms, `select` and `other` are ignored for selects. If you want to add more
 to the list, you can do so by:
 
 ```javascript
 filter: ['value']
-```
-
-#### <a name="visibleOnly"></a> Only filling visible inputs
-By default When filling out forms, all inputs are filled in, even if they are not visible. Set this option to `true` to fill in only visible inputs.
-
-```javascript
-visibleOnly: `bool`
 ```
 
 #### <a name="reuse"></a> Reusing saved values
@@ -162,8 +164,8 @@ To bind events to the commands you add in the [commands](#commands) option, add 
 ```javascript
 events : function() {
   console.log('loaded');
-  $('#test-command').on('click', function(){ 
-    alert(1) 
+  $('#test-command').on('click', function(){
+    alert(1)
   })
 }
 ```
