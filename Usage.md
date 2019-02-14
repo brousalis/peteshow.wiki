@@ -1,4 +1,4 @@
-If you do not create a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins/), you can manually initialize Peteshow using the commands below.
+If you do not create a [custom plugin](https://git.enova.com/brazil/peteshow/wiki/Custom-plugins/), you can manually initialize Peteshow using the commands below.
 
 ## API
 
@@ -8,7 +8,7 @@ Adds the menu to the top left of your page. Press backtick <code>`</code> to tog
 
 #### `Peteshow.fillOutForms()`
 
-Using the [default rules](https://github.com/brousalis/peteshow/blob/master/src/peteshow-core.js#L2), fills out inputs, checkboxes, selects, and radio buttons. While the menu is open, press `f` to call this method.
+Using the [default rules](https://git.enova.com/brazil/peteshow/blob/master/src/peteshow-core.js#L2), fills out inputs, checkboxes, selects, and radio buttons. While the menu is open, press `f` to call this method.
 
 #### `Peteshow.fillOutFormsAndSubmit()`
 
@@ -32,7 +32,7 @@ Methods             | Description
 `randomNumber(length)`        | Returns a random number, you can pass an optional prefix
 `randomNumberRange(min,max)`  | Returns a number between `min` and `max`
 
-To access the stored values used in the [reuse](https://github.com/brousalis/peteshow/wiki/Custom-plugins#reuse) option, use `Peteshow.storage`:
+To access the stored values used in the [reuse](https://git.enova.com/brazil/peteshow/wiki/Custom-plugins#reuse) option, use `Peteshow.storage`:
 
 Methods             | Description
 --------------------|------------------------------------------------
@@ -55,7 +55,7 @@ Keybinding  |  Description
 
 ## Default options
 
-Peteshow can be customized by creating a [custom plugin](https://github.com/brousalis/peteshow/wiki/Custom-plugins). Here are the default options:
+Peteshow can be customized by creating a [custom plugin](https://git.enova.com/brazil/peteshow/wiki/Custom-plugins). Here are the default options:
 
 ```ruby
 options = {
@@ -66,6 +66,7 @@ options = {
   cookies     : false,
   rules       : {},
   ignore      : [],
+  visibleOnly : false,
   filter      : [],
   force       : {},
   reuse       : {},
